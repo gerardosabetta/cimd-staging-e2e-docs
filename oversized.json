@@ -2,7 +2,7 @@
   "client_id": "https://gerardosabetta.github.io/cimd-staging-e2e-docs/oversized.json",
   "client_name": "CIMD staging e2e test client",
   "redirect_uris": [
-    "http://127.0.0.1:53682/callback"
+    "http://127.0.0.1:48761/callback"
   ],
   "grant_types": [
     "authorization_code",
